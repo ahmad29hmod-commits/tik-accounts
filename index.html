@@ -1,0 +1,53 @@
+<!DOCTYPE html><html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok accounts</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #fff;
+  overflow-x: hidden;
+  position: relative;
+  background: #111;
+}/* الخلفية الثعبان مدمجة */ body::before { content: "TIKTOK TIKTOK TIKTOK TIKTOK"; position: absolute; top: 0; left: -50%; font-size: 6rem; color: rgba(0,255,255,0.08); transform: rotate(-25deg); white-space: nowrap; pointer-events: none; z-index: 0; }
+
+.snake { position: fixed; top: -50px; left: -50px; width: 200%; height: 200%; background: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAOEAAADhCAYAAABYd5AmAAA...') no-repeat center center; background-size: contain; opacity: 0.1; animation: moveSnake 20s linear infinite; z-index: 0; }
+
+@keyframes moveSnake { 0% {transform: translate(0,0);} 50% {transform: translate(-10%,10%);} 100% {transform: translate(0,0);} }
+
+header { text-align: center; font-size: 2rem; font-weight: bold; padding: 1rem 0; z-index: 1; position: relative; }
+
+.container { display: flex; flex-wrap: wrap; justify-content: center; gap: 15px; padding: 1rem; z-index: 1; position: relative; }
+
+.card { background: rgba(255,255,255,0.05); border: 1px solid #444; border-radius: 12px; padding: 1rem 2rem; min-width: 120px; text-align: center; transition: transform 0.3s, background 0.3s; cursor: pointer; z-index: 1; position: relative; }
+
+.card:hover { transform: scale(1.1); background: rgba(255,255,255,0.1); }
+
+.username { font-size: 1.2rem; font-weight: bold; color: #fff; }
+
+footer { text-align: center; padding: 1rem 0; font-size: 1rem; background: rgba(0,0,0,0.6); position: relative; z-index: 1; }
+
+footer .number { display: block; margin-top: 0.5rem; font-weight: bold; color: #00f2ff; } </style>
+
+</head>
+<body>
+<div class="snake"></div>
+<header>TikTok accounts</header>
+<div class="container">
+  <div class="card"><div class="username">@yg7a</div></div>
+  <div class="card"><div class="username">@8i2t</div></div>
+  <div class="card"><div class="username">@5k70</div></div>
+  <div class="card"><div class="username">@8uno</div></div>
+  <div class="card"><div class="username">@ci1j</div></div>
+  <div class="card"><div class="username">@z2jd</div></div>
+  <div class="card"><div class="username">@3r5o</div></div>
+  <div class="card"><div class="username">@bqya</div></div>
+</div>
+<footer>
+  <span>للإستفسار والتواصل</span>
+  <span class="number">WHATSAPP: 0555736348</span>
+</footer>
+</body>
+</html>
